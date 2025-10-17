@@ -1,0 +1,19 @@
+﻿<Window x:Class="Smagin_2025_10_15.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Smagin_2025_10_15"
+        xmlns:views="clr-namespace:Smagin_2025_10_15.Views"
+        mc:Ignorable="d"
+            Title="Список товаров" Height="800" Width="1200" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <ListBox Name="listBoxProducts" Margin="10" Width="1040" MaxHeight="710" ScrollViewer.VerticalScrollBarVisibility="Visible">
+            <ListBox.ItemTemplate>
+                <DataTemplate DataType="{x:Type views:ProductModelView}">
+                    <ContentPresenter Content="{Binding}"/>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </Grid>
+</Window>

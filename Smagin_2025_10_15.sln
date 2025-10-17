@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Smagin_2025_10_15", "Smagin_2025_10_15.csproj", "{7F904E28-1A50-4616-8D65-F856B97CF18F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F904E28-1A50-4616-8D65-F856B97CF18F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F904E28-1A50-4616-8D65-F856B97CF18F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F904E28-1A50-4616-8D65-F856B97CF18F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F904E28-1A50-4616-8D65-F856B97CF18F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2F75B63-3E1E-4ED6-B2EF-38BB640B005D}
+	EndGlobalSection
+EndGlobal
